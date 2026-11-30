@@ -1,0 +1,14 @@
+project: savantenvs/xdg-desktop-portal
+target: fuzz_validate_sound
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_validate_sound/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/xdg-desktop-portal-validate-sound --path @@
+    afl: true
+    timeout: 10
+    env:
+      GST_REGISTRY: /mayhem/mayhem/out/gst-registry.bin
+      GST_REGISTRY_UPDATE: "no"

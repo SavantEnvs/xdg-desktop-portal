@@ -1,0 +1,11 @@
+project: savantenvs/xdg-desktop-portal
+target: fuzz_usb_query
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_usb_query/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_usb_query
+    libfuzzer: true
+    timeout: 5

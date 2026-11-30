@@ -1,0 +1,11 @@
+project: savantenvs/xdg-desktop-portal
+target: fuzz_validate_icon
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_validate_icon/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/xdg-desktop-portal-validate-icon --ruleset desktop --path @@
+    afl: true
+    timeout: 5

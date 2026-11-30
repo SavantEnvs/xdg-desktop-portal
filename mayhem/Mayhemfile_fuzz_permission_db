@@ -1,0 +1,11 @@
+project: savantenvs/xdg-desktop-portal
+target: fuzz_permission_db
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_permission_db/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_permission_db
+    libfuzzer: true
+    timeout: 5
