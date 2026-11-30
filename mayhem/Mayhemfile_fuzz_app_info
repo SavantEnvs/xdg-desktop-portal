@@ -1,0 +1,11 @@
+project: savantenvs/xdg-desktop-portal
+target: fuzz_app_info
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_app_info/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_app_info
+    libfuzzer: true
+    timeout: 5

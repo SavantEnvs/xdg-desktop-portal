@@ -1,0 +1,5 @@
+[Runtime]
+name=org.gnome.Platform
+
+[Instance]
+instance-id=42

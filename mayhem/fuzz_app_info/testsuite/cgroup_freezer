@@ -1,0 +1,13 @@
+12:pids:/user.slice/user-1000.slice/user@1000.service
+11:perf_event:/
+10:net_cls,net_prio:/
+9:cpuset:/
+8:memory:/user.slice/user-1000.slice/user@1000.service/apps.slice/apps-org.gnome.Terminal.slice/vte-spawn-228ae109-a869-4533-8988-65ea4c10b492.scope
+7:rdma:/
+6:devices:/user.slice
+5:blkio:/user.slice
+4:hugetlb:/
+3:freezer:/snap.portal-test
+2:cpu,cpuacct:/user.slice
+1:name=systemd:/user.slice/user-1000.slice/user@1000.service/apps.slice/apps-org.gnome.Terminal.slice/vte-spawn-228ae109-a869-4533-8988-65ea4c10b492.scope
+0::/user.slice/user-1000.slice/user@1000.service/apps.slice/apps-org.gnome.Terminal.slice/vte-spawn-228ae109-a869-4533-8988-65ea4c10b492.scope
